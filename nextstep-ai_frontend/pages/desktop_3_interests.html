@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>NextStep AI - Your Interests</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/interests.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../images/img_2_logo.PNG" alt="Logo">
+        </div>
+        <div class="links">
+            <a href="desktop_2_profile.html">Profile</a>
+            <a href="desktop10_dashboard.html">Dashboard</a>
+            <a href="desktop_5_skills.html">Skills</a>
+            <a href="desktop6_internships_saved.html">Internships</a>
+        </div>
+        <button class="signout">Sign Out</button>
+    </nav>
+
+    <div class="container">
+        <h1>Find Your Spark</h1>
+        <p class="subtext">Let AI guide your career—just tell us a bit about you.</p>
+
+        <div class="step-indicator">
+            <div class="progress"></div>
+        </div>
+        <p>Step 2 of 4 — <strong>50% Complete</strong></p>
+        <p style="margin-top: 20px;">Tell us what excites you -- pick all the fields that inspire your future</p>
+
+        <div class="interest-box">
+            <div class="interest-header">
+                <img src="https://static.thenounproject.com/png/3654360-200.png" alt="Interest Icon">
+                <div>
+                    <h2>Your Interests</h2>
+                    <p>What fields excite you most? (Select all that apply)</p>
+                </div>
+            </div>
+
+            <div class="grid-container">
+                <label class="interest-option"><input type="checkbox"> AI & Data Science</label>
+                <label class="interest-option"><input type="checkbox"> Law & Legal Studies</label>
+                <label class="interest-option"><input type="checkbox"> Design & Creativity</label>
+                <label class="interest-option"><input type="checkbox"> Science & Research</label>
+                <label class="interest-option"><input type="checkbox"> Healthcare & Medicine</label>
+                <label class="interest-option"><input type="checkbox"> Arts & Entertainment</label>
+                <label class="interest-option"><input type="checkbox"> Content Creation</label>
+                <label class="interest-option"><input type="checkbox"> Sports & Fitness</label>
+                <label class="interest-option"><input type="checkbox"> Gaming</label>
+                <label class="interest-option"><input type="checkbox"> Writing & Journalism</label>
+                <label class="interest-option"><input type="checkbox"> Travel & Tourism</label>
+                <label class="interest-option"><input type="checkbox"> Marketing & Advertising</label>
+            </div>
+
+            <div class="other-field">
+                Other: <input type="text" placeholder="Your interest">
+            </div>
+        </div>
+
+        <div class="nav-buttons">
+            <button id="prevBtn">&larr; Previous</button>
+            <button id="nextBtn">Next &rarr;</button>
+        </div>
+    </div>
+    <script src="../scripts/auth.js"></script>
+    <script src="../scripts/interests.js"></script>
+</body>
+</html>
